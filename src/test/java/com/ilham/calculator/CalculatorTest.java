@@ -1,12 +1,18 @@
 package com.ilham.calculator;
-import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
+import static org.assertj.core.api.Assertions.assertThat;
 class CalculatorTest {
     @Test
     public void testAddition() {
         Calculator calculator = new Calculator();
         int result = calculator.add(2, 3);
-        assertEquals(5, result, "2 + 3 doit être égal à 5");
+        assertThat(result).isEqualTo(5);
+    }
+    @Test
+    public void testDivision() {
+        Calculator cal = new Calculator();
+        int result = cal.divise(6, 2);
+        assertThat(result).isEqualTo(3);
     }
 
 }
